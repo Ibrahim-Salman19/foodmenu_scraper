@@ -20,7 +20,7 @@ The architecture was intentionally designed for high performance, data integrity
 **1. Clone the repository and navigate into the directory:**
 ```bash
 git clone <your-repo-url>
-cd Task3
+cd foodmenu_scraper
 ```
 
 **2. Install dependencies:**
