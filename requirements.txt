@@ -1,0 +1,9 @@
+httpx[http2]>=0.28.1
+pydantic>=2.10.6
+pandas>=2.2.3
+fake-useragent>=1.5.1
+tenacity>=9.0.0
+beautifulsoup4>=4.13.3
+lxml>=5.3.1
+gspread>=6.1.4
+openpyxl>=3.1.5
