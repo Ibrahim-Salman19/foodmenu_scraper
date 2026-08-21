@@ -10,7 +10,7 @@ import json
 import re
 from pathlib import Path
 
-import requests
+import httpx
 
 from .base import MenuItem, clean_price, make_session, polite_get
 

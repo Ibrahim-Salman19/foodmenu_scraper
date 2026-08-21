@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-import requests
+import httpx
 from bs4 import BeautifulSoup
 
 from .base import MenuItem, clean_price, make_session, polite_get
